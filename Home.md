@@ -1,41 +1,43 @@
-# Vayl Wiki (Skeleton Layout Only)
+# Vayl Documentation
 
-This wiki is currently in structural phase for V4 documentation.
-
-Once development stabilises, pages below will be populated in order:
-Commands → Actions → Custom Commands → Conditionals → Actionpacks
+Welcome to the Vayl Wiki — your one-stop destination for all things **Vayl bot** and **dashboard**. Whether you're setting up for the first time or looking for advanced features, everything you need is here.
 
 ---
 
-## 1) Getting Started
-• [Quickstart](./Quickstart) (Installed → Launched)
-• [Installation](./Installation)
-• [Configuration](./Configuration)
+### 🚀 **Getting Started**
 
-## 2) Core Features
-• [Commands](./Commands)
-• [Actions](./Actions)
-• [Custom Commands](./Custom-Commands)
-• [Conditionals](./Conditionals)
+**New to Vayl?**  
+Head to the [**Installation Guide**](./01_Installation.md) to get started with setup and installation.
 
-## 3) Advanced Features
-• [Actionpacks](./Actionpacks)
-• [Variables](./Variables)
-• [Events & Triggers](./Events)
-• [Phrase Check](./Phrasecheck)
-• [TTS](./TTS)
-
-## 4) Reference / Technical
-• [Syntax Index](./Syntax)
-• [Dashboard Overview](./Dashboard)
-• [Websocket Architecture](./Architecture)
-
-## 5) Meta
-• [Troubleshooting](./Troubleshooting)
-• [Changelog](./Changelog)
-• [FAQ](./FAQ)
+**Already Installed?**  
+Jump straight into customizing Vayl with our [**Commands Guide**](./02_Commands.md).
 
 ---
 
-⚠️ **Documentation content is not final — V4 rewrite pending.**  
-These pages are placeholders to prevent rework later.
+### 💬 **Join the Community**  
+Got questions? Check out our [**Discord**](https://discord.gg/YOURDISCORDLINK) community for support, feature suggestions, and to share how you're using Vayl in your streams!
+
+---
+
+### 📘 **Key Features**  
+Once you're familiar with the basics, dive deeper into Vayl’s features:
+
+- **[Actions](./03_Actions.md)**: Trigger custom events, commands, and more.  
+- **[Event Handling](./05_Events.md)**: Automate responses to various Twitch events.  
+- **[Custom Commands](./06_Custom-Commands.md)**: Build your own commands with permissions and cooldowns.  
+- **[OBS Integration](./10_OBS-Integration.md)**: Connect Vayl to OBS for stream automation.
+
+---
+
+### 📝 **FAQ & Troubleshooting**  
+Having trouble? Check the **[FAQ](./FAQ.md)** for common issues and solutions. You can also report any problems on Discord or through our bug reports channel.
+
+---
+
+### 📢 **Stay Updated**  
+Keep track of the latest features and fixes in the [**Changelog**](./Changelog.md).
+
+---
+
+### 🔧 **Let’s Get Started**  
+To begin your Vayl journey, head over to the [**Installation**](./01_Installation.md) guide!
