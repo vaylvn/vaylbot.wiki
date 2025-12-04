@@ -7,10 +7,10 @@ Welcome to the Vayl Wiki — your one-stop destination for all things **Vayl bot
 ### **Getting Started**
 
 **New to Vayl?**  
-Head to the [**Installation Guide**](./01_Installation.md) to get started with setup and installation.
+Head to the [**Installation Guide**](./01_Installation) to get started with setup and installation.
 
 **Already Installed?**  
-Jump straight into customizing Vayl with our [**Commands Guide**](./02_Commands.md).
+Jump straight into customizing Vayl with our [**Commands Guide**](./02_Commands).
 
 ---
 
