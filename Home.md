@@ -22,9 +22,9 @@ Got questions? Check out our [**Discord**](https://discord.gg/R4Kyw4kMte) commun
 ### **Key Features**  
 Once you're familiar with the basics, dive deeper into Vayl’s features:
 
-- **[Actions](./03---Actions)**: Trigger custom events, commands, and more.  
-- **[Event Handling](./05---Events)**: Automate responses to various Twitch events. 
-- **[OBS Integration](./10---OBS-Integration)**: Connect Vayl to OBS for stream automation.
+- **[Actions](./05---Actions)**: Trigger custom events, commands, and more.  
+- **[Event Handling](./06---Events)**: Automate responses to various Twitch events. 
+- **[OBS Integration](./08---OBS-Integration)**: Connect Vayl to OBS for stream automation.
 
 ---
 
