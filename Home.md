@@ -39,4 +39,4 @@ Keep track of the latest features and fixes in the [**Changelog**](./Changelog.m
 ---
 
 ### 🔧 **Let’s Get Started**  
-To begin your Vayl journey, head over to the [**Installation**](./01_Installation.md) guide!
+To begin your Vayl journey, head over to the [**Installation**](./01---Installation) guide!
