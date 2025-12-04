@@ -1,48 +1,41 @@
-# Vayl Documentation
+# Vayl Wiki (Skeleton Layout Only)
 
-Welcome to the official Vayl Wiki.  
-This is the central knowledgebase for installation, dashboard usage, macros,
-actionpacks, troubleshooting, and development notes.
+This wiki is currently in structural phase for V4 documentation.
 
-If you're new, start here:
-
-➡ **[Getting Started](./Getting-Started)**  
-➡ **[Installation & First Launch](./Installation-&-Setup)**  
-➡ **[Dashboard Overview](./Dashboard)**
+Once development stabilises, pages below will be populated in order:
+Commands → Actions → Custom Commands → Conditionals → Actionpacks
 
 ---
 
-## User Guide
+## 1) Getting Started
+• [Quickstart](./Quickstart) (Installed → Launched)
+• [Installation](./Installation)
+• [Configuration](./Configuration)
 
-### 🟩 Core Pages
-• [Getting Started](./Getting-Started)  
-• [Installation & Setup](./Installation-&-Setup)  
-• [Dashboard Overview](./Dashboard)  
-• [Macros & Actions](./Macros-&-Actions)  
-• [Actionpacks](./Actionpacks)  
-• [Widgets & Overlay Tools](./Widgets)  
-• [Update & Versioning](./Updates)  
+## 2) Core Features
+• [Commands](./Commands)
+• [Actions](./Actions)
+• [Custom Commands](./Custom-Commands)
+• [Conditionals](./Conditionals)
+
+## 3) Advanced Features
+• [Actionpacks](./Actionpacks)
+• [Variables](./Variables)
+• [Events & Triggers](./Events)
+• [Phrase Check](./Phrasecheck)
+• [TTS](./TTS)
+
+## 4) Reference / Technical
+• [Syntax Index](./Syntax)
+• [Dashboard Overview](./Dashboard)
+• [Websocket Architecture](./Architecture)
+
+## 5) Meta
 • [Troubleshooting](./Troubleshooting)
-
----
-
-## Reference
-
-• [Supported Commands](./Commands)  
-• [Event Triggers](./Events)  
-• [Config Structure](./Config)  
-• [Known Limitations](./Limitations)
-
----
-
-## Development / Advanced
-
-• [Self-Hosting / Source Access](./Development)  
-• [Plugin / Actionpack Creation](./Create-Actionpacks)  
-• [WebSocket + API Architecture](./Architecture)  
 • [Changelog](./Changelog)
+• [FAQ](./FAQ)
 
 ---
 
-If something is missing, unclear, or broken — report it here:  
-🐞 https://discord.gg/YOURINVITELINK
+⚠️ **Documentation content is not final — V4 rewrite pending.**  
+These pages are placeholders to prevent rework later.
