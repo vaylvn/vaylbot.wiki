@@ -69,7 +69,7 @@ Example (custom command):
 ```yml
 universal-cooldown: 0
 command:
-    ts:
+    hello:
         cooldown: 
             global: 0
             user: 0
