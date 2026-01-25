@@ -1,5 +1,3 @@
-# Vayl Documentation
-
 Welcome to the Vayl Wiki — your one-stop destination for all things **Vayl bot** and **dashboard**. Whether you're setting up for the first time or looking for advanced features, everything you need is here.
 
 ---
