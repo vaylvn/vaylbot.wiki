@@ -77,41 +77,10 @@ exampleB:
   true:
     - action
     - action
-  false:
-    - action
-    - action
+  false: []
 ```
 
 This format allows multiple conditionals to coexist in a single file.
-
----
-
-## Conditional Structure
-
-A conditional section uses the following structure:
-
-```yml
-section_name:
-  condition: '<expression>'
-  true:
-    - action
-    - action
-  false:
-    - action
-    - action
-```
-
-Or, for single-condition files:
-
-```yml
-condition: '<expression>'
-true:
-  - action
-  - action
-false:
-  - action
-  - action
-```
 
 ### Fields
 
@@ -121,7 +90,7 @@ false:
 | `true` | Actions to run if the condition evaluates to `true` |
 | `false` | Actions to run if the condition evaluates to `false` |
 
-The `false` block may be omitted or left empty.
+The `false` block may be omitted or left empty ("[]").
 
 ---
 
