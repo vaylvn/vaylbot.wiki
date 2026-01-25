@@ -11,7 +11,7 @@ A conditional evaluates an expression and then runs one of two action lists:
 When a `conditional` action is encountered in an action chain:
 
 1. The conditional file is loaded
-2. The specified conditional section is selected
+2. The appropriate conditional section is selected
 3. The condition expression is evaluated
 4. The matching branch (`true` or `false`) is executed immediately
 5. Execution then resumes **after** the conditional in the original action chain
@@ -28,18 +28,67 @@ Conditionals are defined in YAML files located at:
 configuration/conditionals/
 ```
 
-Each file can contain **multiple named conditional sections**.
+Each file may contain **either a single conditional** or **multiple named conditional sections**.
 
 Example filename:
 ```
-swajack.yml
+example.yml
 ```
+
+---
+
+## Calling a Conditional
+
+Conditionals are invoked using the `conditional` action and the `n` prefix.
+
+### Calling the file root (single conditional)
+
+```
+conditional | n:example
+```
+
+This loads `example.yml` and expects the file itself to contain a condition:
+
+```yml
+condition: '<expression>'
+true:
+  - action
+  - action
+false:
+  - action
+  - action
+```
+
+No root section name is required when the file contains only one conditional.
+
+---
+
+### Calling a specific section
+
+```
+conditional | n:example;exampleB
+```
+
+This loads `example.yml` and executes the `exampleB` section:
+
+```yml
+exampleB:
+  condition: '<expression>'
+  true:
+    - action
+    - action
+  false:
+    - action
+    - action
+```
+
+This format allows multiple conditionals to coexist in a single file.
 
 ---
 
 ## Conditional Structure
 
-A conditional section has the following structure:
+A conditional section uses the following structure:
 
 ```yml
 section_name:
@@ -52,6 +101,18 @@ section_name:
     - action
 ```
 
+Or, for single-condition files:
+
+```yml
+condition: '<expression>'
+true:
+  - action
+  - action
+false:
+  - action
+  - action
+```
+
 ### Fields
 
 | Field | Description |
@@ -61,28 +122,6 @@ section_name:
 | `false` | Actions to run if the condition evaluates to `false` |
 
 The `false` block may be omitted or left empty.
-
----
-
-## Calling a Conditional
-
-Conditionals are invoked using the `conditional` action:
-
-```
-conditional | n:file;section
-```
-
-### Examples
-
-Call the default section in a conditional file:
-```
-conditional | n:swajack
-```
-
-Call a specific section:
-```
-conditional | n:swajack;chat
-```
 
 ---
 
@@ -99,6 +138,7 @@ Before evaluation:
 - Numbers resolve to numbers
 
 Example:
+
 ```yml
 condition: '[number:score] < 21 and [number:cards] < 10'
 ```
@@ -128,9 +168,10 @@ This allows:
 - State machines
 
 Example:
+
 ```yml
 true:
-  - conditional | n:swajack;wincheck
+  - conditional | n:example;wincheck
 ```
 
 There is no limit on nesting depth beyond practical readability.
@@ -155,7 +196,7 @@ This checks the active player and routes execution accordingly.
 ## Failure Behaviour
 
 - If a conditional file cannot be found, the action is skipped
-- If a section is missing, the file root is used as a fallback
+- If a requested section is missing, the file root is used as a fallback
 - If evaluation fails, the conditional is skipped and execution continues
 
 Errors are logged but do not crash the action chain.
@@ -180,6 +221,7 @@ Avoid conditionals for:
 ## Summary
 
 - Conditionals evaluate logic and branch execution
+- They can target a file root or a named section
 - They run **inline** and return control to the parent chain
 - They share full variable scope
 - They are composable, nestable, and deterministic
