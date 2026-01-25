@@ -305,13 +305,34 @@ Starts a raid.
 
 <details><summary><strong>redeem:create</strong></summary>
 
-Creates a template channel point redeem.
+Creates a template channel point redeem owned by the bot.
+
+**Arguments**
+- *(none)*
 
 </details>
 
-<details><summary><strong>redeem:enable / redeem:disable / redeem:toggle</strong></summary>
+<details><summary><strong>redeem:enable</strong></summary>
 
-Manages redeem state.
+Enables an existing channel point redeem.
+
+**Arguments**
+- `n` (required) — Redeem name
+
+</details>
+
+<details><summary><strong>redeem:disable</strong></summary>
+
+Disables an existing channel point redeem.
+
+**Arguments**
+- `n` (required) — Redeem name
+
+</details>
+
+<details><summary><strong>redeem:toggle</strong></summary>
+
+Toggles the enabled state of a channel point redeem.
 
 **Arguments**
 - `n` (required) — Redeem name
@@ -320,13 +341,37 @@ Manages redeem state.
 
 <details><summary><strong>redeem:update</strong></summary>
 
-Updates redeem properties.
+Updates redeem properties such as cost.
+
+**Arguments**
+- `n` (required) — Redeem name
+- `c` — New cost
 
 </details>
 
-<details><summary><strong>redeem:complete / redeem:reject</strong></summary>
+<details><summary><strong>redeem:complete</strong></summary>
 
-Completes or rejects a redemption.
+Marks the currently handled redemption as completed.
+
+**Arguments**
+- *(none)*
+
+**Notes**
+- Can only be used during a redeem event
+- Uses event-scoped variables to identify the redemption
+
+</details>
+
+<details><summary><strong>redeem:reject</strong></summary>
+
+Rejects the currently handled redemption.
+
+**Arguments**
+- *(none)*
+
+**Notes**
+- Can only be used during a redeem event
+- Uses event-scoped variables to identify the redemption
 
 </details>
 
@@ -336,13 +381,21 @@ Completes or rejects a redemption.
 
 <details><summary><strong>currency:set</strong></summary>
 
-Sets a user currency balance.
+Sets a user currency balance to an explicit value.
+
+**Arguments**
+- `u` (required) — Target user
+- `v` (required) — Value (supports expressions)
 
 </details>
 
 <details><summary><strong>currency:modify</strong></summary>
 
-Modifies a user currency balance.
+Modifies a user currency balance by a delta.
+
+**Arguments**
+- `u` (required) — Target user
+- `v` (required) — Delta value (supports expressions)
 
 </details>
 
@@ -352,13 +405,20 @@ Modifies a user currency balance.
 
 <details><summary><strong>spinner:spin</strong></summary>
 
-Queues a spinner spin.
+Queues a spin for a spinner widget.
+
+**Arguments**
+- `name` (required) — Spinner name
 
 </details>
 
 <details><summary><strong>spinner:populate</strong></summary>
 
-Populates a spinner from a list.
+Populates a spinner from a list variable.
+
+**Arguments**
+- `name` (required) — Spinner name
+- `list` (required) — List variable name
 
 </details>
 
@@ -379,11 +439,17 @@ Pauses execution for a duration.
 
 Displays a local notification.
 
+**Arguments**
+- `t` (required) — Message text
+
 </details>
 
 <details><summary><strong>playsound</strong></summary>
 
-Plays a local sound file.
+Plays a local sound file from the resources directory.
+
+**Arguments**
+- `s` (required) — Sound name or relative path
 
 </details>
 
@@ -391,16 +457,28 @@ Plays a local sound file.
 
 Plays a text-to-speech message.
 
+**Arguments**
+- `m` (required) — Message text
+- `v` (required) — Voice identifier
+- `h` — Halt current TTS (`true` / `false`)
+- `l` — Character limit
+
 </details>
 
 <details><summary><strong>syscmd</strong></summary>
 
 Executes a system command.
 
+**Arguments**
+- `c` (required) — Command and arguments
+
 </details>
 
 <details><summary><strong>webhook</strong></summary>
 
-Sends a Discord webhook.
+Sends a Discord webhook defined in configuration.
+
+**Arguments**
+- `n` (required) — Webhook name
 
 </details>
